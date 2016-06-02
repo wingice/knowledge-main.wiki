@@ -1,5 +1,6 @@
 Welcome to the knowledge-main wiki!
 
-file:Computer/Editor/Emacs-skills.org
+[[file:Computer/Editor/Emacs-skills.org]]
 
+[[http://www.baidu.com][aaa]]
 
